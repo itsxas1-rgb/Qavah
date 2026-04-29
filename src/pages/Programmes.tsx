@@ -9,7 +9,7 @@ const programmes = [
     icon: Flame,
     title: 'Green Business Skilling Programme',
     partner: 'UNDP / Girls for Climate Action',
-    description: 'With support from UNDP and Girls for Climate Action, Qavah Institute trained 60 young women, especially out-of-school young women, in practical green business skills.',
+    description: 'With support from UNDP and Girls for Climate Action, Qavah Institute trained 2467 young women, especially out-of-school young women, in practical green business skills.',
     skills: [
       'Energy-saving cookstove production',
       'Waste-to-briquette conversion',
