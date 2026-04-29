@@ -32,7 +32,7 @@ const articles = [
     icon: Flame,
     headline: '60 Young Women Gain Practical Green Business Skills',
     date: 'Recent',
-    body: 'With support from UNDP and Girls for Climate Action, Qavah Institute conducted green business skilling for 60 young women, particularly out-of-school young women. The training focused on climate-smart and green enterprise skills including energy-saving cookstoves, waste-to-briquette conversion, nursery bed management and organic input production.',
+    body: 'With support from UNDP and Girls for Climate Action, Qavah Institute conducted green business skilling for 2467 young women, particularly out-of-school young women. The training focused on climate-smart and green enterprise skills including energy-saving cookstoves, waste-to-briquette conversion, nursery bed management and organic input production.',
     cta: 'The intervention enabled young women to gain hands-on skills that can support income generation, environmental protection and community resilience.',
     image: 'https://drive.google.com/file/d/1dgBFhBnNvG2a2LyW79gYjulVNT7DEOye/view?usp=drive_link',
   },
