@@ -7,9 +7,8 @@ const LOGO_URL = 'https://drive.google.com/file/d/166RdvCaIGjU0aXr2kx1tr0OBMoeYu
 const quickLinks = [
   { to: '/about', label: 'About' },
   { to: '/what-we-do', label: 'What We Do' },
-  { to: '/programmes', label: 'Programmes' },
-  { to: '/impact-stories', label: 'Impact Stories' },
-  { to: '/whats-new', label: "What's New" },
+  { to: '/projects', label: 'Projects' },
+  { to: '/impact', label: 'Impact' },
   { to: '/partner', label: 'Partner With Us' },
   { to: '/contact', label: 'Contact' },
 ];
@@ -30,8 +29,7 @@ export default function Footer() {
             <span className="text-xl font-bold tracking-tight">Qavah Institute</span>
           </Link>
             <p className="text-primary-300 text-sm leading-relaxed mb-6">
-              Equipping young people, women, farmers and communities with practical skills in
-              agroecology, climate-smart agriculture, green enterprise and agribusiness innovation.
+              A skilling centre equipping students with practical knowledge and skills that foster learning, innovation, and investment — empowering them to drive sustainable transformation in society.
             </p>
             <p className="text-primary-500 text-xs font-mono">Reg. 80030850056179</p>
           </div>
@@ -61,7 +59,7 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-primary-300">
               <li>Agroecology & Regenerative Farming</li>
               <li>Climate Innovation & Green Enterprise</li>
-              <li>Youth Agribusiness Incubation</li>
+              <li>Agribusiness Incubation & enterprise development</li>
               <li>Community Resilience & Food Security</li>
             </ul>
           </div>

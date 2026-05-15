@@ -11,17 +11,17 @@ const opportunities = [
   {
     icon: GraduationCap,
     title: 'Training and Capacity Building',
-    description: 'Partner with Qavah to deliver practical training in agroecology, green enterprise, climate resilience, agribusiness and youth leadership.',
+    description: 'Partner with Qavah Institute to deliver practical training in sustainable agriculture, entrepreneurship, climate resilience, agribusiness and youth leadership.',
   },
   {
     icon: TrendingUp,
     title: 'Youth Incubation and Enterprise Development',
-    description: 'Support young people to turn skills and ideas into enterprises through mentorship, incubation, market linkages and start-up support.',
+    description: 'Support students to turn skills and ideas into enterprises through mentorship, incubation, market linkages and start-up support.',
   },
   {
     icon: BookOpen,
-    title: 'Research, Learning and Demonstration',
-    description: 'Collaborate on community-based learning, agroecology demonstrations, climate innovation models and documentation of impact.',
+    title: 'Research, Learning and Development',
+    description: 'Collaborate on community-based learning, research for development, innovative models and collective impact.',
   },
   {
     icon: Scale,
@@ -30,7 +30,7 @@ const opportunities = [
   },
   {
     icon: TreePine,
-    title: 'Community Food Security and Livelihoods',
+    title: 'Community Food Systems and Livelihoods',
     description: 'Support household and community-level interventions that improve food production, nutrition and resilience.',
   },
 ];
@@ -51,7 +51,7 @@ export default function Partner() {
     <div>
       <PageHero
         title="Partner With Qavah Institute"
-        subtitle="Qavah Institute works with communities, civil society organisations, development partners, government actors, learning institutions and private sector actors to strengthen agroecology, climate innovation and youth enterprise."
+        subtitle="Qavah Institute works with communities, civil society organisations, development partners, government actors, learning institutions and private sector actors to strengthen sustainable agriculuture, climate innovation, entrepreneurship and youth transformation."
         breadcrumb="Home / Partner"
         image="https://drive.google.com/file/d/1M49QCOrXkoj-OWfI0RUOa_NKySYvUxmH/view?usp=share_link"
       />
@@ -89,7 +89,7 @@ export default function Partner() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Why Partner With Us</p>
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-8">What Makes Qavah Different</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-8">What Makes Qavah Institute Different</h2>
               <div ref={reasonsRef.ref} className="space-y-4">
                 {reasons.map((reason, i) => (
                   <div
@@ -142,7 +142,7 @@ export default function Partner() {
               Let us co-create<br />practical solutions
             </h2>
             <p className="text-lg text-primary-200 max-w-xl mx-auto mb-10 leading-relaxed">
-              For climate resilience, food security and youth transformation. Reach out to Qavah Institute to explore partnership opportunities.
+              For sustainable agriculture, entrepreneurship, climate innovation, and youth transformation. Reach out to Qavah Institute to explore partnership opportunities.
             </p>
             <Link to="/contact" className="btn-primary">
               Get in Touch

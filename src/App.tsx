@@ -3,9 +3,8 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import About from './pages/About';
 import WhatWeDo from './pages/WhatWeDo';
-import Programmes from './pages/Programmes';
-import ImpactStories from './pages/ImpactStories';
-import WhatsNew from './pages/WhatsNew';
+import Projects from './pages/Projects';
+import Impact from './pages/Impact';
 import Partner from './pages/Partner';
 import Contact from './pages/Contact';
 
@@ -17,9 +16,8 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/what-we-do" element={<WhatWeDo />} />
-          <Route path="/programmes" element={<Programmes />} />
-          <Route path="/impact-stories" element={<ImpactStories />} />
-          <Route path="/whats-new" element={<WhatsNew />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/impact" element={<Impact />} />
           <Route path="/partner" element={<Partner />} />
           <Route path="/contact" element={<Contact />} />
         </Route>

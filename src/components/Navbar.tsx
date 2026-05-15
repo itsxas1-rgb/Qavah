@@ -9,9 +9,8 @@ const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
   { to: '/what-we-do', label: 'What We Do' },
-  { to: '/programmes', label: 'Programmes' },
-  { to: '/impact-stories', label: 'Impact' },
-  { to: '/whats-new', label: "What's New" },
+  { to: '/projects', label: 'Projects' },
+  { to: '/impact', label: 'Impact' },
   { to: '/partner', label: 'Partner' },
   { to: '/contact', label: 'Contact' },
 ];

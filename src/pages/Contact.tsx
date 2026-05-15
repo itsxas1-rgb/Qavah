@@ -16,7 +16,7 @@ export default function Contact() {
     <div>
       <PageHero
         title="Get in Touch"
-        subtitle="We would love to hear from you. Reach out to Qavah Institute to learn more about our programmes, partnerships, training opportunities, student enrolment, technical support or community initiatives."
+        subtitle="We would love to hear from you. Reach out to Qavah Institute to learn more about our programmes, partnerships, training opportunities, student enrolment, technical support or community initiatives ."
         breadcrumb="Home / Contact"
         image="https://drive.google.com/file/d/12x-xiP-b2GgW5XbO25u959Sdk6tdEQ-R/view?usp=share_link"
       />
@@ -54,8 +54,11 @@ Jukia hill</p>
                     <Phone className="w-5 h-5 text-primary-500" />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-gray-900 mb-1">Phone</p>
-                    <p className="text-gray-600">+256 783 031 112</p>
+                    <p className="text-sm font-semibold text-gray-900 mb-2">Phone</p>
+                    <p className="text-gray-600 text-base mb-4">+256 783 031 112</p>
+                    <a href="https://www.apply.utclira.ac.ug" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-2.5 w-full sm:w-auto bg-primary-600 text-white text-sm font-semibold rounded-lg hover:bg-primary-700 transition-colors shadow-sm hover:shadow-md">
+                      Apply for Opportunities
+                    </a>
                   </div>
                 </div>
               </div>

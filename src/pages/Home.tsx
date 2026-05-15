@@ -7,35 +7,35 @@ import {
 } from 'lucide-react';
 
 const impactStats = [
-  { value: '540', label: 'households with horticultural farming techniques', icon: TreePine },
+  { value: '540', label: 'Students with horticultural farming techniques', icon: TreePine },
   { value: '2467', label: 'Young women trained in green business skills', icon: Users },
   { value: '3x', label: 'Best Regional Award for West Nile (2023, 2024 & 2025)', icon: Award },
-  { value: '2340', label: 'households trained in intergrated coffee cocoa cassava and agroforestry farming', icon: Sprout },
+  { value: '2340', label: 'Students trained in intergrated coffee cocoa cassava and agroforestry farming', icon: Sprout },
 ];
 
 const focusAreas = [
   {
     icon: Sprout,
     title: 'Agroecology & Regenerative Farming',
-    description: 'We train young people, farmers and communities in sustainable food systems, soil and water conservation, organic inputs, local seed systems, water for production and climate-resilient farming practices.',
+    description: 'We train students(young people, farmers and communities ) in sustainable food systems, soil and water conservation, organic inputs, local seed systems, water for production and climate-resilient farming practices.',
     image: 'https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
     icon: Lightbulb,
-    title: 'Climate Innovation & Green Enterprise',
+    title: 'Climate Innovation & Entrepreneurship',
     description: 'We support practical green business skills such as energy-saving cookstove production, waste-to-briquette conversion, nursery bed management, organic pesticides and fertilizers.',
     image: 'https://images.pexels.com/photos/6962052/pexels-photo-6962052.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
     icon: TrendingUp,
     title: 'Youth Agribusiness Incubation',
-    description: 'We nurture young people with practical skills, mentorship, enterprise ideas and market-oriented opportunities that contribute to job creation and reduced youth unemployment.',
+    description: 'We nurture students with practical skills, mentorship, enterprise ideas and market-oriented opportunities that contribute to job creation and reduced youth unemployment.',
     image: 'https://drive.google.com/file/d/1AhIqwXf0Ir0BUWxlp_0u-629e3I-_i9j/view?usp=share_link',
   },
   {
     icon: Users,
     title: 'Community Resilience & Food Security',
-    description: 'We work with households, rural communities and vulnerable groups to improve food production, nutrition, livelihoods and community-led adaptation.',
+    description: 'We work with students and their respective communities, groups through community schooling to improve food production, nutrition, livelihoods and community-led adaptation.',
     image: 'https://drive.google.com/file/d/12d-KtuEi1eBhfp5pbQJhpAZPKn_28OiT/view?usp=sharing',
   },
 ];
@@ -80,7 +80,7 @@ const newsItems = [
   },
   {
     title: 'Young Women Gain Green Enterprise Skills',
-    excerpt: '60 young women gain practical green business skills through the Green Business Skilling Programme.',
+    excerpt: '60 young women gain practical green business skills through the Green Business Skilling Project.',
     image: 'https://drive.google.com/file/d/1NC024Gxxyl8ApA00dflMNApYxGCX1DEH/view?usp=drive_link',
   },
 ];
@@ -118,7 +118,7 @@ export default function Home() {
               <span className="text-accent-300">Invest.</span>
             </h1>
             <p className={`text-lg sm:text-xl text-primary-100 leading-relaxed mb-10 max-w-xl ${heroRef.isVisible ? 'animate-fade-in-up delay-200' : 'opacity-0'}`}>
-              A skilling centre for agroecology, climate innovation, business skills and youth transformation &mdash; equipping young people and communities with practical skills for sustainable livelihoods.
+              A skilling centre equipping students with practical knowledge and skills that foster learning, innovation, and investment &mdash; empowering them to drive sustainable transformation in society.
             </p>
             <div className={`flex flex-wrap gap-4 ${heroRef.isVisible ? 'animate-fade-in-up delay-300' : 'opacity-0'}`}>
               <Link to="/what-we-do" className="btn-primary">
@@ -138,10 +138,10 @@ export default function Home() {
         <div className="container-max">
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-snug mb-8">
-              We believe in the incredible power of young people, women and communities driving climate justice, food security and sustainable livelihoods.
+              We believe in the incredible power of young people, women and communities driving sustainable transformation in society.
             </p>
             <p className="text-lg text-gray-500 leading-relaxed max-w-2xl mx-auto">
-              At Qavah Institute, learning goes beyond the classroom. We work with young people, women, farmers, civil society organisations and community actors to build practical knowledge, skills and enterprises that respond to the realities of climate change, food insecurity and youth unemployment.
+              At Qavah Institute, learning goes beyond the classroom. We work with young people, women, farmers, civil society organisations and community actors to build practical knowledge, skills and enterprises that respond to the realities of climate change, agriculture, environment, entrepreneurship and generational transformation.
             </p>
           </div>
         </div>
@@ -199,23 +199,23 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Programmes - Card grid with images */}
+      {/* Featured Projects - Card grid with images */}
       <section className="section-padding bg-gray-50">
         <div className="container-max">
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Featured Programmes</p>
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Our Programmes</h2>
+              <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Featured Projects</p>
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Featured Projects</h2>
             </div>
-            <Link to="/programmes" className="text-primary-600 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
-              View all programmes <ChevronRight className="w-4 h-4" />
+            <Link to="/projects" className="text-primary-600 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+              View all projects <ChevronRight className="w-4 h-4" />
             </Link>
           </div>
           <div ref={progRef.ref} className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {programmes.map((prog, i) => (
               <Link
                 key={i}
-                to="/programmes"
+                to="/projects"
                 className={`card group ${progRef.isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}
                 style={{ animationDelay: `${i * 100}ms` }}
               >
@@ -249,7 +249,7 @@ export default function Home() {
               <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Latest From Qavah</p>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">What's New</h2>
             </div>
-            <Link to="/whats-new" className="text-primary-600 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+            <Link to="/impact" className="text-primary-600 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
               All updates <ChevronRight className="w-4 h-4" />
             </Link>
           </div>
@@ -257,7 +257,7 @@ export default function Home() {
             {newsItems.map((item, i) => (
               <Link
                 key={i}
-                to="/whats-new"
+                to="/impact"
                 className={`card group ${newsRef.isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}
                 style={{ animationDelay: `${i * 100}ms` }}
               >
@@ -284,7 +284,7 @@ export default function Home() {
         <div className="container-max px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 text-center mb-6">Working With</p>
           <p className="text-sm text-gray-500 text-center leading-relaxed">
-            Nebbi; Nebbi municipal &bull; ActionAid Uganda &bull; PELUM &bull; MEMPROW &bull; COTA &bull; AFARD &bull; UNDP &bull; QAVAH &bull; ELTHREE &bull; Girls for Climate Action &bull; African Agribusiness Incubators Network
+            NEBBI &bull; NEBBI MUNICIPAL &bull; ACTIONAID UGANDA &bull; PELUM &bull; MEMPROW &bull; COTA &bull; AFARD &bull; UNDP &bull; AGONET &bull; ELTHREE &bull; G4CA &bull; AAIN
           </p>
         </div>
       </section>

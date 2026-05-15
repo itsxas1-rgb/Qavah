@@ -4,7 +4,7 @@ import SafeImage from '../components/SafeImage';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import { Leaf, Flame, TreePine, Scale, Building2, ArrowRight } from 'lucide-react';
 
-const programmes = [
+const projects = [
   {
     icon: Flame,
     title: 'Green Business Skilling Programme',
@@ -63,7 +63,7 @@ const programmes = [
     icon: Building2,
     title: 'Elthree Agroecology Centre',
     partner: 'Qavah Institute',
-    description: 'Qavah established the Elthree Agroecology Centre as a pioneering model in West Nile, supporting practical learning, demonstration and agroecology innovation.',
+    description: 'Qavah Institute established the Elthree Agroecology Centre as a pioneering model in West Nile, supporting practical learning, demonstration and agroecology innovation.',
     skills: [
       'Field-based learning',
       'Agroecology demonstration',
@@ -74,28 +74,28 @@ const programmes = [
   },
 ];
 
-export default function Programmes() {
+export default function Projects() {
   const ref = useScrollAnimation();
 
   return (
     <div>
       <PageHero
-        title="Our Programmes"
+        title="Our Projects"
         subtitle="Qavah Institute implements practical programmes that equip young people, women and communities with skills for sustainable agriculture, green enterprise and climate resilience."
-        breadcrumb="Home / Programmes"
+        breadcrumb="Home / Projects"
         image="https://drive.google.com/file/d/1m4eIOGVKQ0A2EZQEOlMb3JNvFTmi3IZ2/view?usp=share_link"
       />
 
       <section className="section-padding bg-white">
         <div className="container-max">
           <div className="max-w-3xl mb-16">
-            <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Featured Programmes</p>
+            <p className="text-sm font-semibold uppercase tracking-widest text-primary-500 mb-3">Featured Projects</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
-              Hands-On, Community-Rooted Programmes
+              Hands-On, Community-Rooted Projects
             </h2>
           </div>
           <div ref={ref.ref} className="space-y-16 lg:space-y-24">
-            {programmes.map((prog, i) => (
+            {projects.map((prog, i) => (
               <div
                 key={i}
                 className={`grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start ${ref.isVisible ? 'animate-fade-in-up' : 'opacity-0'}`}
