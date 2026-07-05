@@ -56,7 +56,7 @@ Jukia hill</p>
                   <div>
                     <p className="text-sm font-semibold text-gray-900 mb-2">Phone</p>
                     <p className="text-gray-600 text-base mb-4">+256 783 031 112</p>
-                    <a href="https://www.apply.utclira.ac.ug" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-2.5 w-full sm:w-auto bg-primary-600 text-white text-sm font-semibold rounded-lg hover:bg-primary-700 transition-colors shadow-sm hover:shadow-md">
+                    <a href="https://forms.gle/qcQFGCggk2kKNGvi7" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-2.5 w-full sm:w-auto bg-primary-600 text-white text-sm font-semibold rounded-lg hover:bg-primary-700 transition-colors shadow-sm hover:shadow-md">
                       Apply for Opportunities
                     </a>
                   </div>
